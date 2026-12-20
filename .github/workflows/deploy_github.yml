@@ -27,7 +27,7 @@ jobs:
           -cvf "$RUNNER_TEMP/artifact.tar" \
           --exclude=.git \
           --exclude=.github \
-          ./docs/
+          -C ./docs .
     - name: Upload artifact
       uses: actions/upload-artifact@v5
       with:

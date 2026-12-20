@@ -24,12 +24,10 @@ jobs:
     - name: Archive artifact
       run: |
         tar \
-          --dereference \
-          --hard-dereference \
-          --directory docs \
           -cvf "$RUNNER_TEMP/artifact.tar" \
           --exclude=.git \
           --exclude=.github \
+          ./docs/
     - name: Upload artifact
       uses: actions/upload-artifact@v5
       with:

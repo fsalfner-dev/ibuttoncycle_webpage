@@ -3,7 +3,7 @@ Slug: basaltemperatur
 Date: 2025-12-11
 Summary: Was ist die Basaltemperatur und wie wird sie in iButtonCycle gehandhabt?
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 ## Einführung zu Basaltemperaturen ## {: #methoden_uebersicht }
 
 Bei der NFP Methode beruht die Bestimmung der unfruchtbaren Tage auf der Erkennung eines Anstiegs der sogenannten Basaltemperatur. Es gibt zwei unterschiedliche Ansätze zur Bestimmung der Basaltemperatur eines Zyklustages:

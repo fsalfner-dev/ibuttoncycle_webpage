@@ -2,7 +2,7 @@ Title: Temperaturmessungen per USB auslesen
 Date: 2025-12-09
 Summary: iButton Temperaturmessungen mit dem USB Lesegerät importieren
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Übersicht ## {: #uebersicht }
 

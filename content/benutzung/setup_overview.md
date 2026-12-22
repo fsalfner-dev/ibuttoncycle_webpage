@@ -3,7 +3,7 @@ Date: 2025-12-10
 star_prio: 1
 Summary: Wie kommen Temperaturmessungen in die App?
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Problemstellung
 

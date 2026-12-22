@@ -2,7 +2,7 @@ Title: Beschaffenheit des Gebärmutterschleims
 Date: 2022-12-10
 Summary: Wie in iButtonCycle die Beschaffenheit des Gebärmutterschleims verwendet wird.
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 # Einführung zur Beschaffenheit des Gebärmutterschleims in iButtonCycle
 
 Die symptothermale Methode beruht auf der Erkennung eines Temperaturanstiegs zusammen mit der Beobachtung eines weiteren Symptoms, nämlich entweder der Beschaffenheit des Gebärmutterschleims oder des Zustands des Gebärmutterhalses. iButtonCycle unterstützt die Aufzeichnung der Gebärmutterschleimbeschaffenheit. 

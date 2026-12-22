@@ -2,7 +2,7 @@ Title: Speicherort auswählen
 Date: 2025-12-10
 Summary: Entscheidungshilfe zum Speicherort
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Zielsetzung
 

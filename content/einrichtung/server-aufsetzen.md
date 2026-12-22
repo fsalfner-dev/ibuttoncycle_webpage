@@ -2,7 +2,7 @@ Title: Einen eigenen Server aufsetzen
 Date: 2025-12-09
 Summary: Detaillierte Anleitung zur Einrichtung eines iButtonCycle Servers
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Voraussetzungen zum Aufsetzen eines eigenen Servers
 

@@ -2,7 +2,7 @@ Title: iButtonReader einrichten
 Date: 2023-01-01
 Summary: Das Programm iButtonReader am PC einrichten.
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## iButtonReader installieren
 

@@ -3,7 +3,7 @@ Date: 2025-12-10
 Star_prio: 2
 Summary: Den iButton für die automatische Temperaturmessung einrichten
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Inhalt dieser Seite
 

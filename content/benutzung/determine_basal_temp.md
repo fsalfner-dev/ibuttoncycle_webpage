@@ -2,7 +2,7 @@ Title: Basaltemperatur festlegen
 Date: 2025-12-09
 Summary: Festlegen der Basaltemperatur bei automatischer Temperaturmessung
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Übersicht ## {: #uebersicht }
 

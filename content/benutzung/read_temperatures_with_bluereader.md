@@ -2,7 +2,7 @@ Title: Temperaturmessungen mit BlueReader auslesen
 Date: 2025-12-09
 Summary: iButton Temperaturmessungen per BlueReader importieren
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Worum es geht ## {: #uebersicht }
 

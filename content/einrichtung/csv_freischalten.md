@@ -2,7 +2,7 @@ Title: iButton Import einrichten
 Date: 2024-03-27
 Summary: Import von iButton Temperaturmessungen einrichten
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Zielsetzung
 

@@ -3,7 +3,7 @@ Date: 2025-06-04
 star_prio: 1
 Summary: Die Dokumentation zur Hauptansicht der iButtonCycle App
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 Die Hauptansicht der iButtonCycle App ist eine Darstellung zur thermo-symptomalen Verhütungsmethode der natürlichen Familienplanung. Diese Seite erklärt die wesentlichen Elemente.
 

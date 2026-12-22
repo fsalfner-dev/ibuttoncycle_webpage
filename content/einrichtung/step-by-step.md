@@ -3,7 +3,7 @@ Date: 2025-06-04
 Star_prio: 1
 Summary: Einfache Schritt-für-Schritt Anleitung zur Einrichtung der App
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 Die iButtonCycle App dient der Aufzeichnung von der Basalthemperatur, der Zervixschleimkonsistenz und vieler anderer Werte und Symptome zur Unterstützung bei der [natürlichen Familienplanung (NFP)](https://www.familienplanung.de/verhuetung/verhuetungsmethoden/natuerliche-methoden-der-familienplanung-nfp/) 
 Die App unterstützt die symptomatische Methode, die die Basaltemperatur und die Konsistenz des Gebärmutterschleims auswertet.

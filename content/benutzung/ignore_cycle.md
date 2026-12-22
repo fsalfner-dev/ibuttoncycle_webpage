@@ -2,7 +2,7 @@ Title: Zyklen von der Auswertung ausnehmen
 Date: 2025-12-08
 Summary: Im Falle einer Schwangerschaft oder beginnender Menopause können Zyklen von der Auswertung ausgenommen werden.
 
-{% import 'macros.html' as macros %}
+{% import 'macros.html' as macros with context %}
 
 ## Zielstellung
 

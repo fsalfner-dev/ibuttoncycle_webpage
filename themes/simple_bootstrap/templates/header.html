@@ -12,15 +12,15 @@
             {% block navigation %}
             {% if output_file == 'index.html' %}
                 <li class="nav-item">
-                    <a class="nav-link" href="/category/einrichtung.html">Einrichtung</a>
+                    <a class="nav-link" href="{{SITEURL}}/category/einrichtung.html">Einrichtung</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/category/benutzung.html">Benutzung</a>
+                    <a class="nav-link" href="{{SITEURL}}/category/benutzung.html">Benutzung</a>
                 </li>
             {% endif %}
             {% endblock %}
             <li>
-              <a class="nav-link" href="/pages/downloads.html">Downloads</a>
+              <a class="nav-link" href="{{SITEURL}}/pages/downloads.html">Downloads</a>
           </li>
         </ul>
       </div>

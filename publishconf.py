@@ -15,6 +15,10 @@ CATEGORY_FEED_ATOM = ''
 
 DELETE_OUTPUT_DIRECTORY = True
 
+JINJA_GLOBALS = {
+    "SITEURL" : SITEURL,  
+}
+
 # Following items are often useful when publishing
 
 #DISQUS_SITENAME = ""

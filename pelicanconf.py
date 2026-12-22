@@ -1,6 +1,6 @@
 AUTHOR = 'Felix Salfner'
 SITENAME = 'iButtonCycle App'
-SITEURL = ''
+SITEURL = 'http://127.0.0.1:8000'
 
 PATH = 'content'
 STATIC_PATHS = ['images', 'download', '.well-known']
@@ -20,6 +20,10 @@ AUTHOR_FEED_RSS = None
 AUTHOR_SAVE_AS = ''
 
 PLUGINS = None
+
+JINJA_GLOBALS = {
+    "SITEURL" : SITEURL,  
+}
 
 # Blogroll
 LINKS = (('Pelican', 'https://getpelican.com/'),
